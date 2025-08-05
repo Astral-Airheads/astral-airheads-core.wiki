@@ -8,12 +8,16 @@ Pretty sure you knew about logging already and you don't need an explanation wha
 
 **Default settings**
 ```cs
+using AstralAirheads.Logging;
+
 using var logger = new Logger(LoggerSettings.Default);
 logger.LogInfo("This is an informational message!);
 ```
 
 **Custom settings**
 ```cs
+using AstralAirheads.Logging;
+
 var settings = new LoggerSettings(
     // main output 
     LoggerDestination.File,
