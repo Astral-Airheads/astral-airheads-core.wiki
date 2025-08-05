@@ -1,6 +1,6 @@
 # Release changelogs
 
-This documentation page contains the changelogs for each version released into NuGet or GitHub.
+This documentation page contains the changelogs for each version released into NuGet or GitHub. (since this is an open-source library, changelogs for the next version are also added here.)
 
 ## v0.0.2
 
